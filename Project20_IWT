@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Corrected College Page</title>
+<style>
+body { font-family: Arial; margin: 20px; }
+a { margin-right: 10px; }
+.notice { color: blue; }
+</style>
+</head>
+<body>
+<h1>College Website</h1>
+<a href="index.html">Home</a>
+<a href="courses.html">Courses</a>
+<p class="notice">Welcome to our college.</p>
+<img src="campus.jpg" alt="College campus" width="300">
+</body>
+</html>
