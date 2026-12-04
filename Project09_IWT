@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Portal</title>
+<style>
+body { font-family: Arial; margin: 20px; }
+header { background: navy; color: white; padding: 10px; }
+.box { background: lightgray; padding: 15px; margin: 10px 0; }
+</style>
+</head>
+<body>
+<header><h1>Student Portal</h1></header>
+<p><a href="#notices">Notices</a> | <a href="#feedback">Feedback</a></p>
+<div class="box"><h2>Welcome</h2><p>Welcome to the student portal.</p><button
+onclick="alert('Dashboard opened')">Open Dashboard</button></div>
+<div class="box" id="notices"><h2>Notices</h2><p>Practical submissions are going
+on.</p></div>
+<div class="box" id="feedback"><h2>Feedback</h2><input id="message" placeholder="Enter
+feedback"><button onclick="document.getElementById('result').innerHTML='Thank
+you!'">Submit</button><p id="result"></p></div>
+</body>
+</html>
