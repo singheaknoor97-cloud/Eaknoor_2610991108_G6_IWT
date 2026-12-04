@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Profile</title>
+<style>
+body { font-family: Arial; color: black; }
+p { color: green; }
+.profile { background-color: lightblue; padding: 15px; }
+#name { color: navy; }
+p[title] { font-weight: bold; }
+.profile p { font-size: 18px; }
+</style>
+</head>
+<body>
+<div class="profile">
+<h1 id="name">Student Profile</h1>
+<p title="student name">Name: Student Name</p>
+<p>Course: BE CSE</p>
+</div>
+</body>
+</html>
