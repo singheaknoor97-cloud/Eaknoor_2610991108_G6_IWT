@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSE Department</title>
+</head>
+<body>
+<header><h1>CSE Department</h1></header>
+<nav>
+<a href="#about">About</a> |
+<a href="#courses">Courses</a>
+</nav>
+<section id="about">
+<h2>About Us</h2>
+<p>We learn programming and computer science.</p>
+</section>
+<section id="courses">
+<h2>Our Courses</h2>
+<p>C, HTML, CSS and Python.</p>
+</section>
+<aside><p>Notice: Coding club registration is open.</p></aside>
+<footer><p>Computer Science Department</p></footer>
+</body>
+</html>
