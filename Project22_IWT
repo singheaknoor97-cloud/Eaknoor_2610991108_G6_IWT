@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Event</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { font-family: Arial; margin: 20px; }
+img { max-width: 100%; height: auto; }
+.photos { display: flex; flex-wrap: wrap; gap: 10px; }
+.photos img { width: 30%; }
+@media (max-width: 600px) {
+.photos img { width: 100%; }
+}
+</style>
+</head>
+<body>
+<h1>College Event</h1>
+<div class="photos">
+<img src="event1.jpg" alt="College event">
+<img src="event2.jpg" alt="Students at event">
+<img src="event3.jpg" alt="Event audience">
+</div>
+<video controls width="400" preload="metadata" src="event.mp4"></video>
+</body>
+</html>
