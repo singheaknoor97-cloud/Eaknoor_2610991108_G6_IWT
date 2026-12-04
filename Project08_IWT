@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Courses</title>
+<meta name="description" content="Information about college courses">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.png">
+</head>
+<body>
+<header><h1>College Courses</h1></header>
+<main>
+<h2>Web Development</h2>
+<p>Learn HTML and CSS.</p>
+<a href="#contact">Contact us</a>
+</main>
+<footer id="contact"><p>Contact the CSE department.</p></footer>
+</body>
+</html>
