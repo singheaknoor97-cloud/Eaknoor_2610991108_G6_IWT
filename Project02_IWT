@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Profile</title>
+</head>
+<body>
+<!-- My profile page -->
+<h1>My Profile</h1>
+<h2>About Me</h2>
+<p>Hello, I am a CSE student.</p>
+<p>I like <b>coding</b> and <i>web development</i>.</p>
+<a href="https://www.w3.org/">Visit W3C</a>
+</body>
+</html>
