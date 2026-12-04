@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Food Menu</title>
+<style>
+body { font-family: Arial; }
+.menu { display: flex; flex-wrap: wrap; gap: 15px; }
+.item { background: lightyellow; padding: 15px; width: 200px; }
+</style>
+</head>
+<body>
+<h1>College Food Menu</h1>
+<div class="menu">
+<div class="item"><h2>Sandwich</h2><p>Price: Rs. 80</p></div>
+<div class="item"><h2>Dosa</h2><p>Price: Rs. 100</p></div>
+<div class="item"><h2>Cold Coffee</h2><p>Price: Rs. 70</p></div>
+</div>
+</body>
+</html>
