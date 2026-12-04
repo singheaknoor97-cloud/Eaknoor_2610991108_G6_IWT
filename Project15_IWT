@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College News</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { font-family: Arial; margin: 0; }
+header { background: navy; color: white; padding: 20px; }
+.content { display: flex; gap: 20px; padding: 20px; }
+article, aside { background: lightgray; padding: 15px; flex: 1; }
+@media (max-width: 600px) {
+.content { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+<header><h1>College News</h1></header>
+<div class="content">
+<article><h2>Tech Fest</h2><p>Our college is organizing a tech fest.</p></article>
+<aside><h2>Notice</h2><p>Registration is open.</p></aside>
+</div>
+</body>
+</html>
