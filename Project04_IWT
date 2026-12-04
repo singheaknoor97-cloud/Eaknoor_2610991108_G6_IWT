@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSE Courses</title>
+</head>
+<body>
+<h1 id="top">Course Information</h1>
+<a href="#table">Go to Course Table</a>
+<h2>Subjects</h2>
+<ol>
+<li>Programming
+<ul><li>C Language</li><li>Python</li></ul>
+</li>
+<li>Web Technology</li>
+<li>Mathematics</li>
+</ol>
+<h2 id="table">Course Table</h2>
+<table border="1">
+<tr><th>Course</th><th>Duration</th></tr>
+<tr><td>HTML and CSS</td><td>6 weeks</td></tr>
+<tr><td>C Programming</td><td>8 weeks</td></tr>
+</table>
+<p><a href="#top">Back to top</a></p>
+</body>
+</html>
