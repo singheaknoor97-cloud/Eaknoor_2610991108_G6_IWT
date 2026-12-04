@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pseudo Selectors</title>
+<style>
+a:hover { color: red; }
+button:focus { outline: 2px solid orange; }
+li:first-child { font-weight: bold; }
+.notice::before { content: "Note: "; color: red; }
+.notice::after { content: " !"; }
+</style>
+</head>
+<body>
+<h1>College Notices</h1>
+<ul><li>Registration is open</li><li>Workshop next week</li></ul>
+<p class="notice">Submit your form on time</p>
+<a href="#more">Read more</a><br><br>
+<button>Click me</button>
+</body>
+</html>
