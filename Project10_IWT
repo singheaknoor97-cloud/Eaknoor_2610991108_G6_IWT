@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Accessible Student Portal</title>
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+<header><h1>Student Portal</h1></header>
+<nav><a href="#courses">Courses</a> | <a href="#contact">Contact</a></nav>
+<main id="main">
+<section id="courses">
+<h2>Courses</h2>
+<img src="course.jpg" alt="Students learning web development" width="250">
+<p>Learn HTML and CSS.</p>
+</section>
+<form>
+<label for="email">Email:</label>
+<input id="email" type="email" required>
+<button type="submit">Send</button>
+</form>
+</main>
+<footer id="contact">Student Support</footer>
+</body>
+</html>
