@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Fest</title>
+</head>
+<body>
+<h1>College Cultural Fest</h1>
+<p>Welcome to our college event.</p>
+<img src="fest.jpg" alt="College fest" width="400">
+<h2>Music</h2>
+<audio controls src="music.mp3"></audio>
+<h2>Event Video</h2>
+<video controls width="400" src="fest.mp4"></video>
+</body>
+</html>
