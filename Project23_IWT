@@ -1,10 +1,22 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>My Website</title>
+<title>Website Maintenance</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { font-family: Arial; margin: 20px; }
+@media (max-width: 600px) { body { margin: 10px; } }
+</style>
 </head>
 <body>
-<h1>My Website is Live</h1>
-<p>This website is hosted using GitHub Pages.</p>
+<h1>Website Maintenance</h1>
+<p>Website updated on 18 October 2026.</p>
+<h2>Checklist</h2>
+<ul>
+<li>Check all links.</li>
+<li>Check HTML and CSS.</li>
+<li>Test mobile screen.</li>
+<li>Check image descriptions.</li>
+</ul>
 </body>
 </html>
